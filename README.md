@@ -1,4 +1,4 @@
-# Hi, I'm Andrej Mishovski 👋
+## Hi, I'm Andrej Mishovski
 
 **Software Developer | Java • TypeScript • Test Automation**
 
